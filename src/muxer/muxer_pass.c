@@ -774,44 +774,102 @@ pass_muxer_reconfigure(muxer_t* m, const struct streaming_start *ss)
 }
 
 
+static void
+pass_muxer_env_add(char ***envp, int *count, const char *name,
+                   const char *value)
+{
+  size_t len = strlen(name) + 1 + strlen(value ?: "") + 1;
+  char *entry = tvh_malloc(len);
+
+  snprintf(entry, len, "%s=%s", name, value ?: "");
+  *envp = tvh_realloc(*envp, (*count + 2) * sizeof(char *));
+  (*envp)[(*count)++] = entry;
+  (*envp)[*count] = NULL;
+}
+
+static int
+pass_muxer_spawn(pass_muxer_t *pm, const streaming_start_t *ss,
+                 const char *name)
+{
+  const char *cmdline = pm->m_config.u.pass.m_cmdline;
+  const source_info_t *si = &ss->ss_si;
+  char **argv = NULL, **envp = NULL;
+  char uuid[UUID_HEX_SIZE], num[32];
+  int nenv = 0;
+
+  if (spawn_parse_args(&argv, 64, cmdline, NULL))
+    goto error;
+
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_NAME", name);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_SERVICE", si->si_service);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_PROVIDER", si->si_provider);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_NETWORK", si->si_network);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_NETWORK_TYPE",
+                     si->si_network_type);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_MUX", si->si_mux);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_ADAPTER", si->si_adapter);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_SATPOS", si->si_satpos);
+  if (!uuid_empty(&si->si_adapter_uuid))
+    pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_ADAPTER_UUID",
+                       uuid_get_hex(&si->si_adapter_uuid, uuid));
+  if (!uuid_empty(&si->si_network_uuid))
+    pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_NETWORK_UUID",
+                       uuid_get_hex(&si->si_network_uuid, uuid));
+  if (!uuid_empty(&si->si_mux_uuid))
+    pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_MUX_UUID",
+                       uuid_get_hex(&si->si_mux_uuid, uuid));
+  snprintf(num, sizeof(num), "%u", ss->ss_service_id);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_SERVICE_ID", num);
+  snprintf(num, sizeof(num), "%u", si->si_tsid);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_TSID", num);
+  snprintf(num, sizeof(num), "%u", si->si_onid);
+  pass_muxer_env_add(&envp, &nenv, "TVHEADEND_STREAM_ONID", num);
+
+  if (spawn_with_passthrough(argv[0], argv, envp, pm->pm_ofd, &pm->pm_fd,
+                             &pm->pm_spawn_pid, 1)) {
+    tvherror(LS_PASS, "Unable to start pipe '%s' (wrong executable?)", cmdline);
+    goto error;
+  }
+  spawn_free_args(argv);
+  spawn_free_args(envp);
+  return 0;
+
+error:
+  if (argv)
+    spawn_free_args(argv);
+  if (envp)
+    spawn_free_args(envp);
+  pm->pm_error = ENOMEM;
+  return -1;
+}
+
 /**
  * Init the passthrough muxer with streams
  */
 static int
 pass_muxer_init(muxer_t* m, struct streaming_start *ss, const char *name)
 {
-  return pass_muxer_reconfigure(m, ss);
+  pass_muxer_t *pm = (pass_muxer_t*)m;
+  int r;
+
+  r = pass_muxer_reconfigure(m, ss);
+  if (r)
+    return r;
+  if (pm->m_config.u.pass.m_cmdline && pm->m_config.u.pass.m_cmdline[0])
+    return pass_muxer_spawn(pm, ss, name);
+  pm->pm_fd = pm->pm_ofd;
+  return 0;
 }
 
 /**
- * Open the spawned task on demand
+ * Initialise the output file descriptor
  */
 static int
 pass_muxer_open2(pass_muxer_t *pm)
 {
-  const char *cmdline = pm->m_config.u.pass.m_cmdline;
-  char **argv = NULL;
-
   pm->pm_spawn_pid = -1;
-  if (cmdline && cmdline[0]) {
-    argv = NULL;
-    if (spawn_parse_args(&argv, 64, cmdline, NULL))
-      goto error;
-    if (spawn_with_passthrough(argv[0], argv, NULL, pm->pm_ofd, &pm->pm_fd, &pm->pm_spawn_pid, 1)) {
-      tvherror(LS_PASS, "Unable to start pipe '%s' (wrong executable?)", cmdline);
-      goto error;
-    }
-    spawn_free_args(argv);
-  } else {
-    pm->pm_fd = pm->pm_ofd;
-  }
+  pm->pm_fd = pm->pm_ofd;
   return 0;
-
-error:
-  if (argv)
-    spawn_free_args(argv);
-  pm->pm_error = ENOMEM;
-  return -1;
 }
 
 /**
