@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 15:02+0000\n"
+"POT-Creation-Date: 2026-12-28 09:13+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -75,7 +75,7 @@ msgstr ""
 msgid "1"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3802 src/dvr/dvr_db.c:3826 src/dvr/dvr_config.c:782
+#: src/dvr/dvr_db.c:3813 src/dvr/dvr_db.c:3837 src/dvr/dvr_config.c:782
 #: src/dvr/dvr_config.c:827 src/dvr/dvr_config.c:846
 msgid "1 day"
 msgstr ""
@@ -88,17 +88,17 @@ msgstr ""
 msgid "1 minute"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3808 src/dvr/dvr_db.c:3832 src/dvr/dvr_config.c:788
+#: src/dvr/dvr_db.c:3819 src/dvr/dvr_db.c:3843 src/dvr/dvr_config.c:788
 #: src/dvr/dvr_config.c:834 src/dvr/dvr_config.c:852
 msgid "1 month"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3805 src/dvr/dvr_db.c:3829 src/dvr/dvr_config.c:785
+#: src/dvr/dvr_db.c:3816 src/dvr/dvr_db.c:3840 src/dvr/dvr_config.c:785
 #: src/dvr/dvr_config.c:831 src/dvr/dvr_config.c:849
 msgid "1 week"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3812 src/dvr/dvr_db.c:3836 src/dvr/dvr_config.c:792
+#: src/dvr/dvr_db.c:3823 src/dvr/dvr_db.c:3847 src/dvr/dvr_config.c:792
 #: src/dvr/dvr_config.c:856
 msgid "1 year"
 msgstr ""
@@ -159,17 +159,17 @@ msgstr ""
 msgid "2 hours"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3809 src/dvr/dvr_db.c:3833 src/dvr/dvr_config.c:789
+#: src/dvr/dvr_db.c:3820 src/dvr/dvr_db.c:3844 src/dvr/dvr_config.c:789
 #: src/dvr/dvr_config.c:835 src/dvr/dvr_config.c:853
 msgid "2 months"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3806 src/dvr/dvr_db.c:3830 src/dvr/dvr_config.c:786
+#: src/dvr/dvr_db.c:3817 src/dvr/dvr_db.c:3841 src/dvr/dvr_config.c:786
 #: src/dvr/dvr_config.c:832 src/dvr/dvr_config.c:850
 msgid "2 weeks"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3813 src/dvr/dvr_db.c:3837 src/dvr/dvr_config.c:793
+#: src/dvr/dvr_db.c:3824 src/dvr/dvr_db.c:3848 src/dvr/dvr_config.c:793
 #: src/dvr/dvr_config.c:857
 msgid "2 years"
 msgstr ""
@@ -222,22 +222,22 @@ msgstr ""
 msgid "3"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3803 src/dvr/dvr_db.c:3827 src/dvr/dvr_config.c:783
+#: src/dvr/dvr_db.c:3814 src/dvr/dvr_db.c:3838 src/dvr/dvr_config.c:783
 #: src/dvr/dvr_config.c:829 src/dvr/dvr_config.c:847
 msgid "3 days"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3810 src/dvr/dvr_db.c:3834 src/dvr/dvr_config.c:790
+#: src/dvr/dvr_db.c:3821 src/dvr/dvr_db.c:3845 src/dvr/dvr_config.c:790
 #: src/dvr/dvr_config.c:836 src/dvr/dvr_config.c:854
 msgid "3 months"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3807 src/dvr/dvr_db.c:3831 src/dvr/dvr_config.c:787
+#: src/dvr/dvr_db.c:3818 src/dvr/dvr_db.c:3842 src/dvr/dvr_config.c:787
 #: src/dvr/dvr_config.c:833 src/dvr/dvr_config.c:851
 msgid "3 weeks"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3814 src/dvr/dvr_db.c:3838 src/dvr/dvr_config.c:794
+#: src/dvr/dvr_db.c:3825 src/dvr/dvr_db.c:3849 src/dvr/dvr_config.c:794
 #: src/dvr/dvr_config.c:858
 msgid "3 years"
 msgstr ""
@@ -270,7 +270,7 @@ msgstr ""
 msgid "5"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3804 src/dvr/dvr_db.c:3828 src/dvr/dvr_config.c:784
+#: src/dvr/dvr_db.c:3815 src/dvr/dvr_db.c:3839 src/dvr/dvr_config.c:784
 #: src/dvr/dvr_config.c:830 src/dvr/dvr_config.c:848
 msgid "5 days"
 msgstr ""
@@ -283,7 +283,7 @@ msgstr ""
 msgid "6"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3811 src/dvr/dvr_db.c:3835 src/dvr/dvr_config.c:791
+#: src/dvr/dvr_db.c:3822 src/dvr/dvr_db.c:3846 src/dvr/dvr_config.c:791
 #: src/dvr/dvr_config.c:855
 msgid "6 months"
 msgstr ""
@@ -317,7 +317,7 @@ msgstr ""
 msgid "A"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1232
+#: src/dvr/dvr_autorec.c:1257
 msgid "A channel tag (e.g. a group of channels) to which this rule applies."
 msgstr ""
 
@@ -654,7 +654,7 @@ msgstr ""
 msgid "Age"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5147
+#: src/dvr/dvr_db.c:5158
 msgid "Age Rating"
 msgstr ""
 
@@ -687,31 +687,31 @@ msgstr ""
 msgid "All lower-case"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1040 src/dvr/dvr_config.c:887
+#: src/dvr/dvr_autorec.c:1065 src/dvr/dvr_config.c:887
 msgid "All: Record if EPG/XMLTV indicates it is a unique programme"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1046 src/dvr/dvr_config.c:893
+#: src/dvr/dvr_autorec.c:1071 src/dvr/dvr_config.c:893
 msgid "All: Record if different description"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1042 src/dvr/dvr_config.c:889
+#: src/dvr/dvr_autorec.c:1067 src/dvr/dvr_config.c:889
 msgid "All: Record if different episode number"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1044 src/dvr/dvr_config.c:891
+#: src/dvr/dvr_autorec.c:1069 src/dvr/dvr_config.c:891
 msgid "All: Record if different subtitle"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1052 src/dvr/dvr_config.c:899
+#: src/dvr/dvr_autorec.c:1077 src/dvr/dvr_config.c:899
 msgid "All: Record once per day"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1048 src/dvr/dvr_config.c:895
+#: src/dvr/dvr_autorec.c:1073 src/dvr/dvr_config.c:895
 msgid "All: Record once per month"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1050 src/dvr/dvr_config.c:897
+#: src/dvr/dvr_autorec.c:1075 src/dvr/dvr_config.c:897
 msgid "All: Record once per week"
 msgstr ""
 
@@ -815,7 +815,7 @@ msgid ""
 "values using the new v5 linuxdvb API."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1276 src/dvr/dvr_autorec.c:1289
+#: src/dvr/dvr_autorec.c:1301 src/dvr/dvr_autorec.c:1314
 msgid ""
 "An event which starts between this \"start after\" and \"start before\" will "
 "be matched (including boundary values)."
@@ -833,10 +833,10 @@ msgstr ""
 msgid "Anonymize HTSP access"
 msgstr ""
 
-#: src/profile.c:1926 src/dvr/dvr_autorec.c:773 src/dvr/dvr_autorec.c:808
-#: src/dvr/dvr_autorec.c:822 src/dvr/dvr_autorec.c:829
-#: src/dvr/dvr_autorec.c:1007 src/dvr/dvr_autorec.c:1076
-#: src/dvr/dvr_autorec.c:1279 src/dvr/dvr_autorec.c:1292
+#: src/profile.c:1926 src/dvr/dvr_autorec.c:798 src/dvr/dvr_autorec.c:833
+#: src/dvr/dvr_autorec.c:847 src/dvr/dvr_autorec.c:854
+#: src/dvr/dvr_autorec.c:1032 src/dvr/dvr_autorec.c:1101
+#: src/dvr/dvr_autorec.c:1304 src/dvr/dvr_autorec.c:1317
 #: src/dvr/dvr_timerec.c:407
 msgid "Any"
 msgstr ""
@@ -949,20 +949,20 @@ msgstr ""
 msgid "Auto check enabled"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4967
+#: src/dvr/dvr_db.c:4978
 msgid "Auto record"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4976
+#: src/dvr/dvr_db.c:4987
 msgid "Auto record caption"
 msgstr ""
 
-#: src/dvr/dvr_db.c:2111
+#: src/dvr/dvr_db.c:2122
 #, c-format
 msgid "Auto recording%s%s"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4984
+#: src/dvr/dvr_db.c:4995
 msgid "Auto time record"
 msgstr ""
 
@@ -982,7 +982,7 @@ msgstr ""
 msgid "Automatic checking"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4977
+#: src/dvr/dvr_db.c:4988
 msgid "Automatic recording caption."
 msgstr ""
 
@@ -1025,7 +1025,7 @@ msgstr ""
 msgid "Automatically name from network"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4968
+#: src/dvr/dvr_db.c:4979
 msgid "Automatically record."
 msgstr ""
 
@@ -1181,15 +1181,15 @@ msgstr ""
 msgid "Bouquet source."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5036
+#: src/dvr/dvr_db.c:5047
 msgid "Broadcast"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1243
+#: src/dvr/dvr_autorec.c:1268
 msgid "Broadcast type"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5037
+#: src/dvr/dvr_db.c:5048
 msgid "Broadcast."
 msgstr ""
 
@@ -1385,11 +1385,11 @@ msgstr ""
 msgid "Categories: "
 msgstr ""
 
-#: src/dvr/dvr_db.c:5112
+#: src/dvr/dvr_db.c:5123
 msgid "Category"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1119
+#: src/dvr/dvr_autorec.c:1144
 msgid "Category "
 msgstr ""
 
@@ -1401,8 +1401,8 @@ msgstr ""
 msgid "Change parameters"
 msgstr ""
 
-#: src/tvhlog.c:137 src/service.c:193 src/dvr/dvr_db.c:4671
-#: src/dvr/dvr_autorec.c:1218 src/dvr/dvr_timerec.c:572
+#: src/tvhlog.c:137 src/service.c:193 src/dvr/dvr_db.c:4682
+#: src/dvr/dvr_autorec.c:1243 src/dvr/dvr_timerec.c:572
 #: src/input/mpegts/mpegts_mux_dvb.c:684
 msgid "Channel"
 msgstr ""
@@ -1412,11 +1412,11 @@ msgstr ""
 msgid "Channel does not exist"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4682
+#: src/dvr/dvr_db.c:4693
 msgid "Channel icon"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4683
+#: src/dvr/dvr_db.c:4694
 msgid "Channel icon URL."
 msgstr ""
 
@@ -1444,7 +1444,7 @@ msgstr ""
 msgid "Channel mapping options"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4690
+#: src/dvr/dvr_db.c:4701
 msgid "Channel name"
 msgstr ""
 
@@ -1484,7 +1484,7 @@ msgstr ""
 msgid "Channel numbers from"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1231
+#: src/dvr/dvr_autorec.c:1256
 msgid "Channel tag"
 msgstr ""
 
@@ -1697,7 +1697,7 @@ msgstr ""
 #: src/access.c:2237 src/access.c:2583 src/access.c:2722 src/channels.c:1855
 #: src/esfilter.c:714 src/esfilter.c:810 src/esfilter.c:906 src/esfilter.c:1001
 #: src/esfilter.c:1109 src/esfilter.c:1192 src/profile.c:344 src/bouquet.c:1338
-#: src/epggrab/channel.c:908 src/dvr/dvr_db.c:5104 src/dvr/dvr_autorec.c:1491
+#: src/epggrab/channel.c:908 src/dvr/dvr_db.c:5115 src/dvr/dvr_autorec.c:1516
 #: src/dvr/dvr_timerec.c:679 src/dvr/dvr_config.c:1203
 #: src/descrambler/caclient.c:321
 msgid "Comment"
@@ -1875,11 +1875,11 @@ msgstr ""
 msgid "Content reference identifier authority."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5019 src/dvr/dvr_autorec.c:1253
+#: src/dvr/dvr_db.c:5030 src/dvr/dvr_autorec.c:1278
 msgid "Content type"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5020
+#: src/dvr/dvr_db.c:5031
 msgid "Content type."
 msgstr ""
 
@@ -1891,11 +1891,11 @@ msgstr ""
 msgid "Continue if descrambling fails"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1312
+#: src/dvr/dvr_autorec.c:1337
 msgid "Continue recording for x minutes after scheduled stop time"
 msgstr ""
 
-#: src/channels.c:546 src/dvr/dvr_db.c:4645 src/dvr/dvr_config.c:1104
+#: src/channels.c:546 src/dvr/dvr_db.c:4656 src/dvr/dvr_config.c:1104
 msgid "Continue recording for x minutes after scheduled stop time."
 msgstr ""
 
@@ -1917,7 +1917,7 @@ msgstr ""
 msgid "Copy"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5028
+#: src/dvr/dvr_db.c:5039
 msgid "Copyright year"
 msgstr ""
 
@@ -2042,15 +2042,15 @@ msgstr ""
 msgid "Created"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4875 src/dvr/dvr_autorec.c:1481 src/dvr/dvr_timerec.c:669
+#: src/dvr/dvr_db.c:4886 src/dvr/dvr_autorec.c:1506 src/dvr/dvr_timerec.c:669
 msgid "Creator"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5121
+#: src/dvr/dvr_db.c:5132
 msgid "Credits"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5122
+#: src/dvr/dvr_db.c:5133
 msgid "Credits such as cast members"
 msgstr ""
 
@@ -2166,7 +2166,7 @@ msgstr ""
 msgid "DVB CSA (descrambling) Tables"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4927
+#: src/dvr/dvr_db.c:4938
 msgid "DVB EPG ID"
 msgstr ""
 
@@ -2266,7 +2266,7 @@ msgstr ""
 msgid "DVR"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1136
+#: src/dvr/dvr_autorec.c:1161
 msgid "DVR - Auto-recording (Autorecs)"
 msgstr ""
 
@@ -2282,8 +2282,8 @@ msgstr ""
 msgid "DVR Inotify"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3801 src/dvr/dvr_db.c:3825 src/dvr/dvr_db.c:4854
-#: src/dvr/dvr_autorec.c:1454 src/dvr/dvr_timerec.c:650
+#: src/dvr/dvr_db.c:3812 src/dvr/dvr_db.c:3836 src/dvr/dvr_db.c:4865
+#: src/dvr/dvr_autorec.c:1479 src/dvr/dvr_timerec.c:650
 msgid "DVR configuration"
 msgstr ""
 
@@ -2299,11 +2299,11 @@ msgstr ""
 msgid "DVR entry not found"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4826 src/dvr/dvr_autorec.c:1426 src/dvr/dvr_timerec.c:640
+#: src/dvr/dvr_db.c:4837 src/dvr/dvr_autorec.c:1451 src/dvr/dvr_timerec.c:640
 msgid "DVR file retention period"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4816 src/dvr/dvr_autorec.c:1416 src/dvr/dvr_timerec.c:630
+#: src/dvr/dvr_db.c:4827 src/dvr/dvr_autorec.c:1441 src/dvr/dvr_timerec.c:630
 msgid "DVR log retention"
 msgstr ""
 
@@ -2379,7 +2379,7 @@ msgstr ""
 msgid "Data error threshold for failed recordings (0=off)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4918
+#: src/dvr/dvr_db.c:4929
 msgid "Data errors"
 msgstr ""
 
@@ -2411,11 +2411,11 @@ msgstr ""
 msgid "Days of Week"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1323
+#: src/dvr/dvr_autorec.c:1348
 msgid "Days of the week to which the rule should apply."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1322
+#: src/dvr/dvr_autorec.c:1347
 msgid "Days of week"
 msgstr ""
 
@@ -2454,7 +2454,7 @@ msgid "Debugging"
 msgstr ""
 
 #: src/access.c:1715 src/access.c:1727 src/config.c:2129 src/profile.c:334
-#: src/dvr/dvr_db.c:3787 src/transcoding/codec/profile_video_class.c:59
+#: src/dvr/dvr_db.c:3798 src/transcoding/codec/profile_video_class.c:59
 msgid "Default"
 msgstr ""
 
@@ -2563,7 +2563,7 @@ msgstr ""
 msgid "Descrambling timeout (ms)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4777 src/dvr/dvr_db.c:4785
+#: src/dvr/dvr_db.c:4788 src/dvr/dvr_db.c:4796
 #: src/transcoding/codec/profile_class.c:266
 msgid "Description"
 msgstr ""
@@ -2613,11 +2613,11 @@ msgstr ""
 msgid "Digest hash type"
 msgstr ""
 
-#: src/tvhlog.c:151 src/dvr/dvr_db.c:4571
+#: src/tvhlog.c:151 src/dvr/dvr_db.c:4582
 msgid "Digital Video Recorder"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4894 src/dvr/dvr_autorec.c:1163 src/dvr/dvr_timerec.c:561
+#: src/dvr/dvr_db.c:4905 src/dvr/dvr_autorec.c:1188 src/dvr/dvr_timerec.c:561
 msgid "Directory"
 msgstr ""
 
@@ -2632,7 +2632,7 @@ msgstr ""
 msgid "Directory permissions (octal, e.g. 0775)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4895
+#: src/dvr/dvr_db.c:4906
 msgid "Directory used by the entry."
 msgstr ""
 
@@ -2765,19 +2765,19 @@ msgstr ""
 msgid "Don't keep"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4943
+#: src/dvr/dvr_db.c:4954
 msgid "Don't re-record"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4944
+#: src/dvr/dvr_db.c:4955
 msgid "Don't re-record if recording fails."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4936
+#: src/dvr/dvr_db.c:4947
 msgid "Don't re-schedule if recording fails."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4935
+#: src/dvr/dvr_db.c:4946
 msgid "Don't reschedule"
 msgstr ""
 
@@ -2797,7 +2797,7 @@ msgstr ""
 msgid "Drop \"fe=\" parameter"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1403 src/dvr/dvr_config.c:1525
+#: src/dvr/dvr_autorec.c:1428 src/dvr/dvr_config.c:1525
 msgid "Duplicate handling"
 msgstr ""
 
@@ -3123,7 +3123,7 @@ msgstr ""
 msgid "Enable/disable LNA."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1149
+#: src/dvr/dvr_autorec.c:1174
 msgid "Enable/disable auto-rec rule."
 msgstr ""
 
@@ -3199,7 +3199,7 @@ msgstr ""
 msgid "Enable/disable the device."
 msgstr ""
 
-#: src/access.c:2529 src/access.c:2706 src/dvr/dvr_db.c:4584
+#: src/access.c:2529 src/access.c:2706 src/dvr/dvr_db.c:4595
 #: src/dvr/dvr_timerec.c:537 src/input/mpegts/mpegts_mux_sched.c:141
 msgid "Enable/disable the entry."
 msgstr ""
@@ -3224,7 +3224,7 @@ msgstr ""
 #: src/channels.c:432 src/channels.c:1787 src/service.c:172 src/imagecache.c:96
 #: src/esfilter.c:620 src/profile.c:324 src/bouquet.c:1212
 #: src/ratinglabels.c:634 src/epggrab/module.c:171 src/epggrab/channel.c:784
-#: src/dvr/dvr_db.c:4583 src/dvr/dvr_autorec.c:1148 src/dvr/dvr_timerec.c:536
+#: src/dvr/dvr_db.c:4594 src/dvr/dvr_autorec.c:1173 src/dvr/dvr_timerec.c:536
 #: src/dvr/dvr_config.c:999 src/descrambler/caclient.c:304
 #: src/input/mpegts/mpegts_input.c:239 src/input/mpegts/mpegts_network.c:191
 #: src/input/mpegts/mpegts_mux.c:535 src/input/mpegts/mpegts_mux_sched.c:140
@@ -3316,7 +3316,7 @@ msgstr ""
 msgid "Environment (pipe)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4170 src/dvr/dvr_db.c:5046
+#: src/dvr/dvr_db.c:4181 src/dvr/dvr_db.c:5057
 msgid "Episode"
 msgstr ""
 
@@ -3325,15 +3325,15 @@ msgstr ""
 msgid "Episode %d"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4700
+#: src/dvr/dvr_db.c:4711
 msgid "Episode image"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4701
+#: src/dvr/dvr_db.c:4712
 msgid "Episode image."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5047
+#: src/dvr/dvr_db.c:5058
 msgid "Episode number/ID."
 msgstr ""
 
@@ -3349,15 +3349,15 @@ msgstr ""
 msgid "Equestrian"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4902
+#: src/dvr/dvr_db.c:4913
 msgid "Error code"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4903
+#: src/dvr/dvr_db.c:4914
 msgid "Error code of entry."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4910
+#: src/dvr/dvr_db.c:4921
 msgid "Errors"
 msgstr ""
 
@@ -3375,7 +3375,7 @@ msgstr ""
 msgid "Event does not exist"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:938
+#: src/dvr/dvr_autorec.c:963
 msgid "Every day"
 msgstr ""
 
@@ -3463,23 +3463,23 @@ msgstr ""
 msgid "Extra arguments"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5113
+#: src/dvr/dvr_db.c:5124
 msgid "Extra categories, typically from xmltv"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5131
+#: src/dvr/dvr_db.c:5142
 msgid "Extra keywords, typically from xmltv"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1301
+#: src/dvr/dvr_autorec.c:1326
 msgid "Extra start time"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1311
+#: src/dvr/dvr_autorec.c:1336
 msgid "Extra stop time"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4793
+#: src/dvr/dvr_db.c:4804
 msgid "Extra text"
 msgstr ""
 
@@ -3536,11 +3536,11 @@ msgstr ""
 msgid "Failed view"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4716
+#: src/dvr/dvr_db.c:4727
 msgid "Fanart image"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4717
+#: src/dvr/dvr_db.c:4728
 msgid "Fanart image."
 msgstr ""
 
@@ -3595,15 +3595,15 @@ msgstr ""
 msgid "File permissions (octal, e.g. 0664)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4951
+#: src/dvr/dvr_db.c:4962
 msgid "File removed"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5063
+#: src/dvr/dvr_db.c:5074
 msgid "File size"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4886
+#: src/dvr/dvr_db.c:4897
 msgid "Filename"
 msgstr ""
 
@@ -3611,7 +3611,7 @@ msgstr ""
 msgid "Filename (including path)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4887
+#: src/dvr/dvr_db.c:4898
 msgid "Filename used by the entry."
 msgstr ""
 
@@ -3643,7 +3643,7 @@ msgstr ""
 msgid "Finished"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5096
+#: src/dvr/dvr_db.c:5107
 msgid "First aired"
 msgstr ""
 
@@ -3800,7 +3800,7 @@ msgstr ""
 msgid "Foreign countries"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3816 src/dvr/dvr_db.c:3840 src/dvr/dvr_config.c:796
+#: src/dvr/dvr_db.c:3827 src/dvr/dvr_db.c:3851 src/dvr/dvr_config.c:796
 #: src/dvr/dvr_config.c:860
 msgid "Forever"
 msgstr ""
@@ -3853,7 +3853,7 @@ msgid "Free-form field, enter whatever you like here."
 msgstr ""
 
 #: src/access.c:2238 src/access.c:2584 src/access.c:2721 src/channels.c:1856
-#: src/dvr/dvr_db.c:5105 src/dvr/dvr_autorec.c:1492 src/dvr/dvr_timerec.c:680
+#: src/dvr/dvr_db.c:5116 src/dvr/dvr_autorec.c:1517 src/dvr/dvr_timerec.c:680
 msgid "Free-form text field, enter whatever you like here."
 msgstr ""
 
@@ -3889,7 +3889,7 @@ msgstr ""
 msgid "Frequency (kHz)"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:920
+#: src/dvr/dvr_autorec.c:945
 msgid "Fri"
 msgstr ""
 
@@ -3922,7 +3922,7 @@ msgid ""
 "logotype, etc."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1200
+#: src/dvr/dvr_autorec.c:1225
 msgid "Full-text"
 msgstr ""
 
@@ -3972,11 +3972,11 @@ msgstr ""
 msgid "Generic options"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5139
+#: src/dvr/dvr_db.c:5150
 msgid "Genre"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5140
+#: src/dvr/dvr_db.c:5151
 msgid "Genre of program"
 msgstr ""
 
@@ -4140,7 +4140,7 @@ msgstr ""
 msgid "Hierarchy"
 msgstr ""
 
-#: src/profile.c:256 src/dvr/dvr_db.c:3789
+#: src/profile.c:256 src/dvr/dvr_db.c:3800
 msgid "High"
 msgstr ""
 
@@ -4198,7 +4198,7 @@ msgstr ""
 msgid "How to handle duplicate recordings."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1404
+#: src/dvr/dvr_autorec.c:1429
 msgid ""
 "How to handle duplicate recordings. The 'Use DVR Configuration' value (the "
 "default) inherits the settings from the assigned DVR configuration"
@@ -4533,7 +4533,7 @@ msgid ""
 "usage. Backdrops and stills prefer landscape images."
 msgstr ""
 
-#: src/profile.c:255 src/dvr/dvr_db.c:3788
+#: src/profile.c:255 src/dvr/dvr_db.c:3799
 msgid "Important"
 msgstr ""
 
@@ -4752,7 +4752,7 @@ msgstr ""
 msgid "Keys"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5130
+#: src/dvr/dvr_db.c:5141
 msgid "Keyword"
 msgstr ""
 
@@ -4850,11 +4850,11 @@ msgstr ""
 msgid "Last hit"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4836
+#: src/dvr/dvr_db.c:4847
 msgid "Last played position"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4837
+#: src/dvr/dvr_db.c:4848
 msgid "Last played position when the recording isn't fully watched yet."
 msgstr ""
 
@@ -5035,31 +5035,31 @@ msgstr ""
 msgid "Local discovery IP address"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1060 src/dvr/dvr_config.c:907
+#: src/dvr/dvr_autorec.c:1085 src/dvr/dvr_config.c:907
 msgid "Local: Record if different description"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1054 src/dvr/dvr_config.c:901
+#: src/dvr/dvr_autorec.c:1079 src/dvr/dvr_config.c:901
 msgid "Local: Record if different episode number"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1058 src/dvr/dvr_config.c:905
+#: src/dvr/dvr_autorec.c:1083 src/dvr/dvr_config.c:905
 msgid "Local: Record if different subtitle"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1056 src/dvr/dvr_config.c:903
+#: src/dvr/dvr_autorec.c:1081 src/dvr/dvr_config.c:903
 msgid "Local: Record if different title"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1066 src/dvr/dvr_config.c:913
+#: src/dvr/dvr_autorec.c:1091 src/dvr/dvr_config.c:913
 msgid "Local: Record once per day"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1062 src/dvr/dvr_config.c:909
+#: src/dvr/dvr_autorec.c:1087 src/dvr/dvr_config.c:909
 msgid "Local: Record once per month"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1064 src/dvr/dvr_config.c:911
+#: src/dvr/dvr_autorec.c:1089 src/dvr/dvr_config.c:911
 msgid "Local: Record once per week"
 msgstr ""
 
@@ -5112,7 +5112,7 @@ msgstr ""
 msgid "Logout"
 msgstr ""
 
-#: src/profile.c:258 src/dvr/dvr_db.c:3791
+#: src/profile.c:258 src/dvr/dvr_db.c:3802
 msgid "Low"
 msgstr ""
 
@@ -5212,7 +5212,7 @@ msgstr ""
 msgid "Maintain used storage space in MiB (0=disabled)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3839 src/dvr/dvr_config.c:795
+#: src/dvr/dvr_db.c:3850 src/dvr/dvr_config.c:795
 msgid "Maintained space"
 msgstr ""
 
@@ -5370,11 +5370,11 @@ msgstr ""
 msgid "Maximum bandwidth (Kbps)"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1436
+#: src/dvr/dvr_autorec.c:1461
 msgid "Maximum count (0=default)"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1345
+#: src/dvr/dvr_autorec.c:1370
 msgid "Maximum duration"
 msgstr ""
 
@@ -5395,11 +5395,11 @@ msgstr ""
 msgid "Maximum period (mins)"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1445
+#: src/dvr/dvr_autorec.c:1470
 msgid "Maximum schedule limit (0=default)"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1382
+#: src/dvr/dvr_autorec.c:1407
 msgid "Maximum season"
 msgstr ""
 
@@ -5415,7 +5415,7 @@ msgstr ""
 msgid "Maximum timeout (seconds)"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1365
+#: src/dvr/dvr_autorec.c:1390
 msgid "Maximum year"
 msgstr ""
 
@@ -5439,7 +5439,7 @@ msgstr ""
 msgid "Merge services with the same name into one channel."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1208
+#: src/dvr/dvr_autorec.c:1233
 msgid "Merge-text"
 msgstr ""
 
@@ -5459,7 +5459,7 @@ msgstr ""
 msgid "Minimal channel number"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1334
+#: src/dvr/dvr_autorec.c:1359
 msgid "Minimum duration"
 msgstr ""
 
@@ -5467,11 +5467,11 @@ msgstr ""
 msgid "Minimum rotor time (seconds)"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1374
+#: src/dvr/dvr_autorec.c:1399
 msgid "Minimum season"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1356
+#: src/dvr/dvr_autorec.c:1381
 msgid "Minimum year"
 msgstr ""
 
@@ -5524,7 +5524,7 @@ msgstr ""
 msgid "Module ID used to grab EPG data."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:916
+#: src/dvr/dvr_autorec.c:941
 msgid "Mon"
 msgstr ""
 
@@ -5638,7 +5638,7 @@ msgstr ""
 
 #: src/channels.c:450 src/channels.c:1803 src/bouquet.c:1268
 #: src/memoryinfo.c:46 src/epggrab/module.c:152 src/epggrab/channel.c:697
-#: src/epggrab/channel.c:839 src/dvr/dvr_autorec.c:1156
+#: src/epggrab/channel.c:839 src/dvr/dvr_autorec.c:1181
 #: src/dvr/dvr_timerec.c:544 src/input/mpegts/mpegts_input.c:272
 #: src/input/mpegts/mpegts_mux.c:585
 #: src/input/mpegts/linuxdvb/linuxdvb_satconf.c:1556
@@ -5647,11 +5647,11 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5089
+#: src/dvr/dvr_db.c:5100
 msgid "Name (or date) of program the entry is a rerun of."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4691
+#: src/dvr/dvr_db.c:4702
 msgid "Name of channel the entry recorded from."
 msgstr ""
 
@@ -5834,11 +5834,11 @@ msgstr ""
 msgid "Never"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1080
+#: src/dvr/dvr_autorec.c:1105
 msgid "New / premiere"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1078
+#: src/dvr/dvr_autorec.c:1103
 msgid "New / premiere / unknown"
 msgstr ""
 
@@ -5904,7 +5904,7 @@ msgstr ""
 msgid "No channel enabled"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:940
+#: src/dvr/dvr_autorec.c:965
 msgid "No days"
 msgstr ""
 
@@ -5920,7 +5920,7 @@ msgstr ""
 msgid "No input detected"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:983
+#: src/dvr/dvr_autorec.c:1008
 msgid "No rating needed"
 msgstr ""
 
@@ -5956,7 +5956,7 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: src/profile.c:257 src/dvr/dvr_db.c:3790
+#: src/profile.c:257 src/dvr/dvr_db.c:3801
 #: src/input/mpegts/linuxdvb/linuxdvb_satconf.c:234
 msgid "Normal"
 msgstr ""
@@ -5987,7 +5987,7 @@ msgstr ""
 msgid "Not set (none or channel configuration)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4551 src/dvr/dvr_autorec.c:815
+#: src/dvr/dvr_db.c:4562 src/dvr/dvr_autorec.c:840
 msgid "Not set (use channel or DVR configuration)"
 msgstr ""
 
@@ -5999,27 +5999,27 @@ msgstr ""
 msgid "Number of days to keep recorded files."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4827
+#: src/dvr/dvr_db.c:4838
 msgid "Number of days to keep the file."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1427 src/dvr/dvr_timerec.c:641
+#: src/dvr/dvr_autorec.c:1452 src/dvr/dvr_timerec.c:641
 msgid "Number of days to keep the recorded file."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4817 src/dvr/dvr_timerec.c:631
+#: src/dvr/dvr_db.c:4828 src/dvr/dvr_timerec.c:631
 msgid "Number of days to retain entry information."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1417
+#: src/dvr/dvr_autorec.c:1442
 msgid "Number of days to retain information about recording."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4919
+#: src/dvr/dvr_db.c:4930
 msgid "Number of errors that occurred during recording (Transport errors)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4911
+#: src/dvr/dvr_db.c:4922
 msgid "Number of errors that occurred during recording."
 msgstr ""
 
@@ -6064,7 +6064,7 @@ msgstr ""
 msgid "Number of services."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4846
+#: src/dvr/dvr_db.c:4857
 msgid "Number of times this recording was played."
 msgstr ""
 
@@ -6151,7 +6151,7 @@ msgstr ""
 msgid "On"
 msgstr ""
 
-#: src/dvr/dvr_db.c:3815 src/dvr/dvr_config.c:859
+#: src/dvr/dvr_db.c:3826 src/dvr/dvr_config.c:859
 msgid "On file removal"
 msgstr ""
 
@@ -6304,15 +6304,15 @@ msgstr ""
 msgid "Override the frontend type."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4865 src/dvr/dvr_autorec.c:1473 src/dvr/dvr_timerec.c:661
+#: src/dvr/dvr_db.c:4876 src/dvr/dvr_autorec.c:1498 src/dvr/dvr_timerec.c:661
 msgid "Owner"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4866 src/dvr/dvr_timerec.c:662
+#: src/dvr/dvr_db.c:4877 src/dvr/dvr_timerec.c:662
 msgid "Owner of the entry."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1474
+#: src/dvr/dvr_autorec.c:1499
 msgid "Owner of the rule."
 msgstr ""
 
@@ -6399,15 +6399,15 @@ msgstr ""
 msgid "Parameters"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5001
+#: src/dvr/dvr_db.c:5012
 msgid "Parent entry"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5002
+#: src/dvr/dvr_db.c:5013
 msgid "Parent entry."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5190
+#: src/dvr/dvr_db.c:5201
 msgid "Parental rating label UUID."
 msgstr ""
 
@@ -6636,7 +6636,7 @@ msgstr ""
 msgid "Post-processor command"
 msgstr ""
 
-#: src/channels.c:545 src/dvr/dvr_db.c:4644 src/dvr/dvr_config.c:1103
+#: src/channels.c:545 src/dvr/dvr_db.c:4655 src/dvr/dvr_config.c:1103
 msgid "Post-recording padding"
 msgstr ""
 
@@ -6676,7 +6676,7 @@ msgstr ""
 msgid "Pre-processor command"
 msgstr ""
 
-#: src/channels.c:530 src/dvr/dvr_db.c:4616 src/dvr/dvr_config.c:1087
+#: src/channels.c:530 src/dvr/dvr_db.c:4627 src/dvr/dvr_config.c:1087
 msgid "Pre-recording padding"
 msgstr ""
 
@@ -6743,7 +6743,7 @@ msgstr ""
 msgid "Previously recorded"
 msgstr ""
 
-#: src/epggrab/module.c:179 src/dvr/dvr_db.c:4802 src/dvr/dvr_autorec.c:1390
+#: src/epggrab/module.c:179 src/dvr/dvr_db.c:4813 src/dvr/dvr_autorec.c:1415
 #: src/dvr/dvr_timerec.c:617 src/dvr/dvr_config.c:1034
 #: src/input/mpegts/mpegts_input.c:248
 #: src/input/mpegts/linuxdvb/linuxdvb_satconf.c:1563
@@ -6762,7 +6762,7 @@ msgid ""
 "cancel lower-priority events."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4803 src/dvr/dvr_autorec.c:1391 src/dvr/dvr_timerec.c:618
+#: src/dvr/dvr_db.c:4814 src/dvr/dvr_autorec.c:1416 src/dvr/dvr_timerec.c:618
 msgid ""
 "Priority of the recording. Higher priority entries will take precedence and "
 "cancel lower-priority events. The 'Not Set' value inherits the settings from "
@@ -6809,27 +6809,27 @@ msgid ""
 "Conditional Access filter."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4786
+#: src/dvr/dvr_db.c:4797
 msgid "Program synopsis (display only)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4778
+#: src/dvr/dvr_db.c:4789
 msgid "Program synopsis."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4959
+#: src/dvr/dvr_db.c:4970
 msgid "Program unique ID (from grabber)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4960
+#: src/dvr/dvr_db.c:4971
 msgid "Program unique ID (from grabber), such as MV101010101.0000"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4710
+#: src/dvr/dvr_db.c:4721
 msgid "Programme backdrop"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4710
+#: src/dvr/dvr_db.c:4721
 msgid "Programme backdrop image."
 msgstr ""
 
@@ -6837,19 +6837,19 @@ msgstr ""
 msgid "Programme image types"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4708
+#: src/dvr/dvr_db.c:4719
 msgid "Programme poster"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4708
+#: src/dvr/dvr_db.c:4719
 msgid "Programme poster image."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4712
+#: src/dvr/dvr_db.c:4723
 msgid "Programme still"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4712
+#: src/dvr/dvr_db.c:4723
 msgid "Programme still image."
 msgstr ""
 
@@ -6966,39 +6966,39 @@ msgstr ""
 msgid "Radio"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5208
+#: src/dvr/dvr_db.c:5219
 msgid "Rating Authority"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5209
+#: src/dvr/dvr_db.c:5220
 msgid "Rating Authority."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5216
+#: src/dvr/dvr_db.c:5227
 msgid "Rating Country"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5217
+#: src/dvr/dvr_db.c:5228
 msgid "Rating Country."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5200
+#: src/dvr/dvr_db.c:5211
 msgid "Rating Icon"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5201
+#: src/dvr/dvr_db.c:5212
 msgid "Rating Icon URL."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5224
+#: src/dvr/dvr_db.c:5235
 msgid "Rating Label"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5189
+#: src/dvr/dvr_db.c:5200
 msgid "Rating Label UUID"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5225
+#: src/dvr/dvr_db.c:5236
 msgid "Rating Label."
 msgstr ""
 
@@ -7049,7 +7049,7 @@ msgstr ""
 msgid "Realm name"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1038 src/dvr/dvr_config.c:885
+#: src/dvr/dvr_autorec.c:1063 src/dvr/dvr_config.c:885
 msgid "Record all"
 msgstr ""
 
@@ -7061,7 +7061,7 @@ msgstr ""
 msgid "Recorded file(s) retention period"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5064
+#: src/dvr/dvr_db.c:5075
 msgid "Recording file size."
 msgstr ""
 
@@ -7069,7 +7069,7 @@ msgstr ""
 msgid "Recording info retention period"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4845
+#: src/dvr/dvr_db.c:4856
 msgid "Recording play count"
 msgstr ""
 
@@ -7123,7 +7123,7 @@ msgstr ""
 msgid "Reorder DVBSUB"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1082
+#: src/dvr/dvr_autorec.c:1107
 msgid "Repeated"
 msgstr ""
 
@@ -7153,7 +7153,7 @@ msgstr ""
 msgid "Reports"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5088
+#: src/dvr/dvr_db.c:5099
 msgid "Rerun of"
 msgstr ""
 
@@ -7482,7 +7482,7 @@ msgstr ""
 msgid "Samples per second."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:921
+#: src/dvr/dvr_autorec.c:946
 msgid "Sat"
 msgstr ""
 
@@ -7522,35 +7522,35 @@ msgstr ""
 msgid "Save in Description"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5171
+#: src/dvr/dvr_db.c:5182
 msgid "Saved Rating Authority"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5179
+#: src/dvr/dvr_db.c:5190
 msgid "Saved Rating Country"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5163
+#: src/dvr/dvr_db.c:5174
 msgid "Saved Rating Icon Path"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5155
+#: src/dvr/dvr_db.c:5166
 msgid "Saved Rating Label"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5172
+#: src/dvr/dvr_db.c:5183
 msgid "Saved parental rating authority for once recording is complete."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5180
+#: src/dvr/dvr_db.c:5191
 msgid "Saved parental rating country for once recording is complete."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5156
+#: src/dvr/dvr_db.c:5167
 msgid "Saved parental rating for once recording is complete."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5164
+#: src/dvr/dvr_db.c:5175
 msgid "Saved parental rating icon for once recording is complete."
 msgstr ""
 
@@ -7590,15 +7590,15 @@ msgstr ""
 msgid "Schedule frequency (in cron format)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5080
+#: src/dvr/dvr_db.c:5091
 msgid "Schedule status"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5081
+#: src/dvr/dvr_db.c:5092
 msgid "Schedule status."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4663
+#: src/dvr/dvr_db.c:4674
 msgid "Scheduled Duration"
 msgstr ""
 
@@ -7606,11 +7606,11 @@ msgstr ""
 msgid "Scheduled for recording"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4628
+#: src/dvr/dvr_db.c:4639
 msgid "Scheduled start time"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4655
+#: src/dvr/dvr_db.c:4666
 msgid "Scheduled stop time"
 msgstr ""
 
@@ -7674,7 +7674,7 @@ msgid ""
 "filename available)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4169
+#: src/dvr/dvr_db.c:4180
 msgid "Season"
 msgstr ""
 
@@ -7786,7 +7786,7 @@ msgstr ""
 msgid "Select the transport used for this tuner."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1244
+#: src/dvr/dvr_autorec.c:1269
 msgid "Select type of broadcast."
 msgstr ""
 
@@ -7845,11 +7845,11 @@ msgstr ""
 msgid "Serial number"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1465
+#: src/dvr/dvr_autorec.c:1490
 msgid "Series link"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1466
+#: src/dvr/dvr_autorec.c:1491
 msgid "Series link ID."
 msgstr ""
 
@@ -8153,11 +8153,11 @@ msgstr ""
 msgid "Skip x number of transport packets."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5010
+#: src/dvr/dvr_db.c:5021
 msgid "Slave entry"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5011
+#: src/dvr/dvr_db.c:5022
 msgid "Slave entry."
 msgstr ""
 
@@ -8358,7 +8358,7 @@ msgstr ""
 msgid "Standard / auto"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1263
+#: src/dvr/dvr_autorec.c:1288
 msgid "Star rating"
 msgstr ""
 
@@ -8366,11 +8366,11 @@ msgstr ""
 msgid "Start"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1275
+#: src/dvr/dvr_autorec.c:1300
 msgid "Start after"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1288
+#: src/dvr/dvr_autorec.c:1313
 msgid "Start before"
 msgstr ""
 
@@ -8383,12 +8383,12 @@ msgid ""
 "entry or DVR profile will be used."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4617
+#: src/dvr/dvr_db.c:4628
 msgid ""
 "Start recording earlier than the EPG/timer-defined start time by x minutes."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1302
+#: src/dvr/dvr_autorec.c:1327
 msgid "Start recording earlier than the defined start time by x minutes."
 msgstr ""
 
@@ -8401,7 +8401,7 @@ msgid ""
 "channel or DVR entry will be used."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4607
+#: src/dvr/dvr_db.c:4618
 msgid "Start time"
 msgstr ""
 
@@ -8417,7 +8417,7 @@ msgid ""
 "tuner 2 will talk to port 9985, and tuner 3 will talk to port 9986."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5071 src/descrambler/caclient.c:329
+#: src/dvr/dvr_db.c:5082 src/descrambler/caclient.c:329
 msgid "Status"
 msgstr ""
 
@@ -8449,7 +8449,7 @@ msgstr ""
 msgid "Stop"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4636
+#: src/dvr/dvr_db.c:4647
 msgid "Stop time"
 msgstr ""
 
@@ -8598,7 +8598,7 @@ msgstr ""
 msgid "Subsystem Output Settings"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4743 src/dvr/dvr_db.c:4751 src/epggrab/module/eit.c:1779
+#: src/dvr/dvr_db.c:4754 src/dvr/dvr_db.c:4762 src/epggrab/module/eit.c:1779
 msgid "Subtitle"
 msgstr ""
 
@@ -8610,31 +8610,31 @@ msgstr ""
 msgid "Subtitle codec profile"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4752
+#: src/dvr/dvr_db.c:4763
 msgid "Subtitle of the program (if any) (display only)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4744
+#: src/dvr/dvr_db.c:4755
 msgid "Subtitle of the program (if any)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4794
+#: src/dvr/dvr_db.c:4805
 msgid "Subtitle, summary or description of the program (if any)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4760 src/dvr/dvr_db.c:4768 src/epggrab/module/eit.c:1780
+#: src/dvr/dvr_db.c:4771 src/dvr/dvr_db.c:4779 src/epggrab/module/eit.c:1780
 msgid "Summary"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4769
+#: src/dvr/dvr_db.c:4780
 msgid "Summary of the program (if any) (display only)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4761
+#: src/dvr/dvr_db.c:4772
 msgid "Summary of the program (if any)."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:922
+#: src/dvr/dvr_autorec.c:947
 msgid "Sun"
 msgstr ""
 
@@ -8885,15 +8885,15 @@ msgstr ""
 msgid "The Content reference identifier (CRID) authority."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4855
+#: src/dvr/dvr_db.c:4866
 msgid "The DVR profile to be used/used by the recording."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1455
+#: src/dvr/dvr_autorec.c:1480
 msgid "The DVR profile to be used/used by this rule."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4928
+#: src/dvr/dvr_db.c:4939
 msgid "The EPG ID used by the entry."
 msgstr ""
 
@@ -9001,7 +9001,7 @@ msgid ""
 "XMLTV data. Root node = 'category'."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5148
+#: src/dvr/dvr_db.c:5159
 msgid "The age rating of the program."
 msgstr ""
 
@@ -9027,7 +9027,7 @@ msgid ""
 "you have a special use case for one of the others. See Help for details."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1120
+#: src/dvr/dvr_autorec.c:1145
 msgid ""
 "The category of the program to look for. The xmltv providers often supply "
 "detailed categories such as Sitcom, Movie, Track/field, etc. This lets you "
@@ -9037,7 +9037,7 @@ msgid ""
 "programme categories."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4672
+#: src/dvr/dvr_db.c:4683
 msgid "The channel name the entry will record from."
 msgstr ""
 
@@ -9045,7 +9045,7 @@ msgstr ""
 msgid "The channel on the cable provider's network."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1219
+#: src/dvr/dvr_autorec.c:1244
 msgid ""
 "The channel on which this rule applies, i.e. the channel you're aiming to "
 "record. You can leave this field blank to apply the rule to all channels."
@@ -9077,17 +9077,17 @@ msgstr ""
 msgid "The code which may be used for HTTP streaming."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1254
+#: src/dvr/dvr_autorec.c:1279
 msgid ""
 "The content type (Movie/Drama, Sports, etc.) to be used to filter matching "
 "events/programs."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5029
+#: src/dvr/dvr_db.c:5040
 msgid "The copyright year of the program."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4591
+#: src/dvr/dvr_db.c:4602
 msgid "The create time of the entry describing the recording."
 msgstr ""
 
@@ -9163,13 +9163,13 @@ msgstr ""
 msgid "The device's serial number."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1375
+#: src/dvr/dvr_autorec.c:1400
 msgid ""
 "The earliest season for the programme. Programmes must be equal to or later "
 "than this season."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1357
+#: src/dvr/dvr_autorec.c:1382
 msgid ""
 "The earliest year for the programme. Programmes must be equal to or later "
 "than this year."
@@ -9255,13 +9255,13 @@ msgstr ""
 msgid "The language to which the filter should apply."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1383
+#: src/dvr/dvr_autorec.c:1408
 msgid ""
 "The latest season for the programme. Programmes must be equal to or earlier "
 "than this season."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1366
+#: src/dvr/dvr_autorec.c:1391
 msgid ""
 "The latest year for the programme. Programmes must be equal to or earlier "
 "than this year."
@@ -9342,7 +9342,7 @@ msgstr ""
 msgid "The manufacturer of the SAT>IP server."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1346
+#: src/dvr/dvr_autorec.c:1371
 msgid ""
 "The maximal duration of a matching event - in other words, only match "
 "programmes that are no longer than this duration."
@@ -9393,7 +9393,7 @@ msgstr ""
 msgid "The maximum number of input streams allowed on this network."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1446
+#: src/dvr/dvr_autorec.c:1471
 msgid "The maximum number of recording entries this rule can create."
 msgstr ""
 
@@ -9405,7 +9405,7 @@ msgstr ""
 msgid "The maximum number of services to decrypt per mux."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1437
+#: src/dvr/dvr_autorec.c:1462
 msgid "The maximum number of times this rule can be triggered."
 msgstr ""
 
@@ -9415,7 +9415,7 @@ msgid ""
 "subscription."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1335
+#: src/dvr/dvr_autorec.c:1360
 msgid ""
 "The minimal duration of a matching event - in other words, only match "
 "programs that are no shorter than this duration."
@@ -9432,7 +9432,7 @@ msgid ""
 "delay is not applied."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1264
+#: src/dvr/dvr_autorec.c:1289
 msgid ""
 "The minimum number of stars the broadcast should have - in other words, only "
 "match programs that have at least this rating."
@@ -9467,7 +9467,7 @@ msgstr ""
 msgid "The name of the profile."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1157
+#: src/dvr/dvr_autorec.c:1182
 msgid "The name of the rule."
 msgstr ""
 
@@ -9647,11 +9647,11 @@ msgstr ""
 msgid "The realm name for HTTP authorization."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4952
+#: src/dvr/dvr_db.c:4963
 msgid "The recorded file was removed intentionally"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5073
+#: src/dvr/dvr_db.c:5084
 msgid "The recording/entry status."
 msgstr ""
 
@@ -9676,11 +9676,11 @@ msgid ""
 "You can change this to ACTIVE to queue a scan of this mux."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4629
+#: src/dvr/dvr_db.c:4640
 msgid "The scheduled start time, including any padding."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4656
+#: src/dvr/dvr_db.c:4667
 msgid "The scheduled stop time, including any padding."
 msgstr ""
 
@@ -9773,7 +9773,7 @@ msgid ""
 "divided by 100."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4608
+#: src/dvr/dvr_db.c:4619
 msgid "The start time of the recording."
 msgstr ""
 
@@ -9818,7 +9818,7 @@ msgid ""
 "the URL was last requested. Zero means unlimited cache (not recommended)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4637
+#: src/dvr/dvr_db.c:4648
 msgid "The time the entry stops/stopped being recorded."
 msgstr ""
 
@@ -9827,7 +9827,7 @@ msgid ""
 "The time window to cut the stop time from the overlapped event in seconds."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1177
+#: src/dvr/dvr_autorec.c:1202
 msgid ""
 "The title of the program to look for. Note that this accepts case-"
 "insensitive regular expressions."
@@ -9837,7 +9837,7 @@ msgstr ""
 msgid "The total number of services found."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4664
+#: src/dvr/dvr_db.c:4675
 msgid "The total scheduled duration."
 msgstr ""
 
@@ -9874,7 +9874,7 @@ msgstr ""
 msgid "The user agent string for the built-in HTTP client."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4876 src/dvr/dvr_autorec.c:1482 src/dvr/dvr_timerec.c:670
+#: src/dvr/dvr_db.c:4887 src/dvr/dvr_autorec.c:1507 src/dvr/dvr_timerec.c:670
 msgid ""
 "The user who created the recording, or the auto-recording source and IP "
 "address if scheduled by a matching rule."
@@ -9923,7 +9923,7 @@ msgstr ""
 msgid "Thriller"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:919
+#: src/dvr/dvr_autorec.c:944
 msgid "Thu"
 msgstr ""
 
@@ -9979,7 +9979,7 @@ msgstr ""
 msgid "Time profiling"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4993
+#: src/dvr/dvr_db.c:5004
 msgid "Time record caption"
 msgstr ""
 
@@ -9988,15 +9988,15 @@ msgstr ""
 msgid "Time recording%s%s"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4590
+#: src/dvr/dvr_db.c:4601
 msgid "Time the entry was created"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4599
+#: src/dvr/dvr_db.c:4610
 msgid "Time the entry was last watched"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4600
+#: src/dvr/dvr_db.c:4611
 msgid "Time the entry was last watched."
 msgstr ""
 
@@ -10012,7 +10012,7 @@ msgstr ""
 msgid "Time to stop recording/time the recording stopped."
 msgstr ""
 
-#: src/dvr/dvr_db.c:5097
+#: src/dvr/dvr_db.c:5108
 msgid "Time when the program was first aired"
 msgstr ""
 
@@ -10024,11 +10024,11 @@ msgstr ""
 msgid "Timeout (secs)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4994
+#: src/dvr/dvr_db.c:5005
 msgid "Timer-based automatic record caption."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4985
+#: src/dvr/dvr_db.c:4996
 msgid "Timer-based automatic recording."
 msgstr ""
 
@@ -10036,19 +10036,19 @@ msgstr ""
 msgid "Timeshift"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4726 src/dvr/dvr_db.c:4734 src/dvr/dvr_timerec.c:551
+#: src/dvr/dvr_db.c:4737 src/dvr/dvr_db.c:4745 src/dvr/dvr_timerec.c:551
 msgid "Title"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1176
+#: src/dvr/dvr_autorec.c:1201
 msgid "Title (regexp)"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4735
+#: src/dvr/dvr_db.c:4746
 msgid "Title of the program (display only)."
 msgstr ""
 
-#: src/dvr/dvr_db.c:4727
+#: src/dvr/dvr_db.c:4738
 msgid "Title of the program."
 msgstr ""
 
@@ -10184,7 +10184,7 @@ msgid ""
 "word is a number, it is used as the channel number."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:917
+#: src/dvr/dvr_autorec.c:942
 msgid "Tue"
 msgstr ""
 
@@ -10270,7 +10270,7 @@ msgstr ""
 msgid "UPnP Protocol"
 msgstr ""
 
-#: src/tvhlog.c:98 src/wizard.c:881 src/dvr/dvr_db.c:5055
+#: src/tvhlog.c:98 src/wizard.c:881 src/dvr/dvr_db.c:5066
 #: src/input/mpegts/iptv/iptv.c:952 src/input/mpegts/iptv/iptv_mux.c:130
 msgid "URL"
 msgstr ""
@@ -10287,7 +10287,7 @@ msgstr ""
 msgid "URL with the SAT>IP server XML location"
 msgstr ""
 
-#: src/dvr/dvr_db.c:5056
+#: src/dvr/dvr_db.c:5067
 msgid "URL."
 msgstr ""
 
@@ -10504,7 +10504,7 @@ msgstr ""
 msgid "Unicable type"
 msgstr ""
 
-#: src/profile.c:259 src/dvr/dvr_db.c:3792
+#: src/profile.c:259 src/dvr/dvr_db.c:3803
 msgid "Unimportant"
 msgstr ""
 
@@ -10626,7 +10626,7 @@ msgstr ""
 msgid "Use AC-3 detection."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1036
+#: src/dvr/dvr_autorec.c:1061
 msgid "Use DVR configuration"
 msgstr ""
 
@@ -11000,7 +11000,7 @@ msgstr ""
 msgid "Web theme"
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:918
+#: src/dvr/dvr_autorec.c:943
 msgid "Wed"
 msgstr ""
 
@@ -11020,7 +11020,7 @@ msgstr ""
 msgid "Western hemisphere (latitude direction)."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1209
+#: src/dvr/dvr_autorec.c:1234
 msgid ""
 "When 'Merge-Text' is selected, the title pattern is matched against a merged "
 "single string consisting of the title + subtitle + summary + description + "
@@ -11070,7 +11070,7 @@ msgid ""
 "overhead so is disabled by default."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1164
+#: src/dvr/dvr_autorec.c:1189
 msgid ""
 "When specified, this setting overrides the subdirectory rules (except the "
 "base directory) defined in the DVR configuration and puts all recordings "
@@ -11083,7 +11083,7 @@ msgid ""
 "with the highest streaming priority set here. See Help for details."
 msgstr ""
 
-#: src/dvr/dvr_autorec.c:1201
+#: src/dvr/dvr_autorec.c:1226
 msgid ""
 "When the fulltext is checked, the title pattern is matched against title, "
 "subtitle, summary and description."
@@ -11242,7 +11242,7 @@ msgstr ""
 msgid "good"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4520
+#: src/dvr/dvr_db.c:4531
 msgid "hrs"
 msgstr ""
 
@@ -11291,11 +11291,11 @@ msgstr ""
 msgid "lowdelay: Restrict to only the lowest delay modes"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4521
+#: src/dvr/dvr_db.c:4532
 msgid "min"
 msgstr ""
 
-#: src/dvr/dvr_db.c:4522
+#: src/dvr/dvr_db.c:4533
 msgid "mins"
 msgstr ""
 
